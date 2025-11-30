@@ -1,0 +1,9 @@
+const String LOGIN="user/login";
+const String PRODUCTS="products";
+const String CATEGORIES="products/categories";
+const String PROFILE="auth/me";
+const String SEARCH="products/search";
+const String ADD_TO_CART="carts/add";
+const String GET_CARTS="carts/user/";
+const String GET_USERS="users";
+const String ALL_PRODUCTS_CATEGORY="products/category/";

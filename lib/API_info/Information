@@ -1,0 +1,9 @@
+https://dummyjson.com/users/login
+https://dummyjson.com/users/id           (delete,update)
+https://dummyjson.com/products
+
+https://dummyjson.com/docs             (documentation)
+
+Login(username:emilys,password:emilyspass),
+Login(  "username": "oliviaw",
+                    "password": "oliviawpass",), // has carts
